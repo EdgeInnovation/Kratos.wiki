@@ -1,0 +1,3 @@
+Open Shortest Path First (OSPF) is a routing protocol for IP networks. 
+
+The OSPF routing protocol has largely replaced the older Routing Information Protocol (RIP) in corporate networks. Using OSPF, a router that learns of a change to a routing table (when it is reconfigured by network staff, for example) or detects a change in the network immediately multicasts the information to all other OSPF hosts in the network so they will all have the same routing table information. OSPF sends only the part that has changed and only when a change has taken place.
